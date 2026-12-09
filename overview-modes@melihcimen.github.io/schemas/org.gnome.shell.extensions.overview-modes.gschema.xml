@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.overview-modes" path="/org/gnome/shell/extensions/overview-modes/">
+    <key name="search-only" type="as">
+      <default><![CDATA[['<Control>Return']]]></default>
+      <summary>Open search without window previews</summary>
+    </key>
+  </schema>
+</schemalist>

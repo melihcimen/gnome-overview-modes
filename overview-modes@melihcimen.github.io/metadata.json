@@ -1,0 +1,9 @@
+{
+  "uuid": "overview-modes@melihcimen.github.io",
+  "name": "Overview Modes",
+  "description": "Super opens the window overview and pressing it twice opens the app grid. Ctrl+Enter opens search only: no window previews, the screen just blurs in place. Esc closes the app grid and search in one press.",
+  "url": "https://github.com/melihcimen/gnome-overview-modes",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.overview-modes",
+  "version": 1
+}
