@@ -14,6 +14,8 @@ In search mode you see no window previews and nothing shrinks: the screen
 blurs in place and you can type right away. It works like a launcher, but it
 is the normal GNOME search, so all your search providers are there.
 
+![Demo: Super, then Super twice, then Ctrl+Enter](screenshots/demo.webp)
+
 ![Search mode after Ctrl+Enter: the desktop is blurred in place, no window previews](screenshots/search-mode.png)
 
 Esc closes the app grid and the search in one press, instead of first going
