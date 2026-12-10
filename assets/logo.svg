@@ -2,7 +2,7 @@
 <rect x="16" y="16" width="224" height="224" rx="48" fill="#2d2d2d"/>
 <rect x="16.5" y="16.5" width="223" height="223" rx="47.5" fill="none" stroke="#ffffff" stroke-opacity=".08"/>
 
-<rect x="52" y="56" width="68" height="50" rx="10" fill="#f6f5f4"/><rect x="136" y="56" width="68" height="50" rx="10" fill="#f6f5f4" opacity=".38"/>
-<g fill="#f6f5f4"><circle cx="66" cy="140" r="7"/><circle cx="66" cy="160" r="7"/><circle cx="66" cy="180" r="7"/><circle cx="86" cy="140" r="7"/><circle cx="86" cy="160" r="7"/><circle cx="86" cy="180" r="7"/><circle cx="106" cy="140" r="7"/><circle cx="106" cy="160" r="7"/><circle cx="106" cy="180" r="7"/></g>
-<circle cx="168" cy="152" r="24" stroke="#e95420" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M186 170 l18 18" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="56" y="56" width="144" height="60" rx="12" stroke="#f6f5f4" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<g fill="#f6f5f4"><circle cx="70" cy="152" r="11"/><circle cx="106" cy="152" r="11"/><circle cx="70" cy="188" r="11"/><circle cx="106" cy="188" r="11"/></g>
+<circle cx="164" cy="160" r="24" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/><path d="M182 178 L200 196" stroke="#e95420" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
 </svg>
